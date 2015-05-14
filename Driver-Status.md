@@ -1,4 +1,3 @@
-# Machine Driver Status
 This shows the status of the various drivers for Docker Machine.
 
 | Driver | Status | Notes |
