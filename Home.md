@@ -5,7 +5,6 @@ The **Machine Project** uses an [Open-Source Planning Process](https://github.co
 Project Pages define the goals of each Milestone and identify current progress.
 
 | Project Page | Target Date  | Current Sprint |  Platform Version |
-|--------------|-------------|----------------|----------------|
-| [Machine 0.4.0](https://github.com/docker/machine/wiki/0.4.0-Milestone-Project-Page) | 08/04/2015 | (https://github.com/docker/machine/wiki/0.4.0-Milestone-Project-Page)  |  Docker 1.8.0 |
-| [Machine 0.3.0](https://github.com/docker/machine/wiki/0.3.0-Milestone-Project-Page) | 06/16/2015 | [Sprint 17 ](https://github.com/docker/machine/wiki/0.3.0-Milestone-Project-Page#sprint-17)  |  Docker 1.7.0 |
+|--------------|--------------|----------------|-------------------|
+| [Machine 0.4.0](https://github.com/docker/machine/wiki/0.4.0-Milestone-Project-Page) | 08/04/2015 | (https://github.com/docker/machine/wiki/0.4.0-Milestone-Project-Page)  |  Docker 1.8.0 || [Machine 0.3.0](https://github.com/docker/machine/wiki/0.3.0-Milestone-Project-Page) | 06/16/2015 | [Sprint 17 ](https://github.com/docker/machine/wiki/0.3.0-Milestone-Project-Page#sprint-17)  |  Docker 1.7.0 |
 | [Machine 0.2.0](https://github.com/docker/machine/wiki/0.2.0-Milestone-Project-Page)|  04/16/2015 |  |  Docker 1.6.0 |
