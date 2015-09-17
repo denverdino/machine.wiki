@@ -15,5 +15,5 @@ Project Pages define the goals of each Milestone and identify current progress.
 | Date | Topic | Recording Link |
 |-----|-----|-----|
 | 2015-08-20 | Moving to Plugins | https://bluejeans.com/s/8vFc |
-| 2015-09-17 | Plugin Update | |
+| 2015-09-17 | Plugin Update | https://bluejeans.com/s/8AEf |
 | 2015-10-15 | | |
