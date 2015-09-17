@@ -12,4 +12,8 @@ Project Pages define the goals of each Milestone and identify current progress.
 | [Machine 0.2.0](https://github.com/docker/machine/wiki/0.2.0-Milestone-Project-Page)|  04/16/2015 |  |  Docker 1.6.0 |
 
 ### Community Meetings
-- 2015-08-20: https://bluejeans.com/s/8vFc
+| Date | Topic | Recording Link |
+|-----|-----|-----|
+| 2015-08-20 | Moving to Plugins | https://bluejeans.com/s/8vFc |
+| 2015-09-17 | Plugin Update | |
+| 2015-10-15 | | |
